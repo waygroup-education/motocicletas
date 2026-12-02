@@ -59,7 +59,7 @@ module.exports = {
       ] },
     /* Cierre: pantalla especial sin número, en el orden del Word (tras el tema 4; arquitecto 2026-12-01) */
     { id: 'conclusion',   titulo: 'Cierre',                        tipo: 'especial' },
-    // { id: 'evaluacion', titulo: 'Evaluación',                  tipo: 'especial' },
+    { id: 'evaluacion',   titulo: 'Evaluación',                    tipo: 'especial' },
     { id: 'glosario',     titulo: 'Glosario',                      tipo: 'especial' },
     { id: 'referencias',  titulo: 'Referencias',                   tipo: 'especial' },
   ],

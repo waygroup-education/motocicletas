@@ -3,22 +3,367 @@
         <h1 class="ova-screen__title">Evaluación</h1>
       </header>
 
-      <!-- Evaluación estándar: sin cabecera superior; el tema va dentro de cada actividad;
+      <!-- Evaluación estándar Waygroup (como fertilizantes): sin cabecera superior; el tema va dentro de cada actividad;
            la franja inferior lleva anterior · progreso · contador · siguiente.
-           Enunciados, opciones y respuesta correcta: literales del documento de evaluación. -->
-      <div class="ova-evalquiz" data-ova-evalquiz data-label-item="Actividad" data-label-items="actividades" data-reveal>
+           Fuente: insumos/preguntas/Motocicleta_Evaluacion_Afianzamiento_20_Preguntas_Maquetacion.docx (20 ítems de
+           selección múltiple con única respuesta), con F1 y F2 corregidas por el arquitecto (2026-12-01; original en
+           insumos/preguntas-original/). Título, contexto, pregunta, opciones, clave y retroalimentación literales del banco;
+           la retroalimentación es la misma para acierto y error. La ficha técnica, la convención y la clave no van:
+           son del instrumento. -->
+      <div class="ova-evalquiz" data-ova-evalquiz data-label-item="Pregunta" data-label-items="preguntas" data-reveal>
 
         <div class="ova-evalquiz__slide is-active" data-slide="intro">
           <div class="ova-eval__cuerpo">
-            <p class="ova-eval__lead" data-ova-hueco="presentación de la evaluación, literal del documento de evaluación"></p>
-            <div data-ova-hueco="los datos de la evaluación: cuántas actividades, de qué tipos y que hay retroalimentación"></div>
+            <!-- «Propósito» del banco, literal -->
+            <p class="ova-eval__lead">Integrar los cuatro temas del curso mediante casos de conducción y decisiones de seguridad.</p>
+            <div class="ova-eval__datos">
+              <div class="ova-eval__dato"><span class="v">20</span><span class="l">preguntas</span></div>
+              <div class="ova-eval__dato"><span class="v">1</span><span class="l">tipo: selección múltiple con única respuesta (4 opciones)</span></div>
+              <div class="ova-eval__dato"><span class="v"><iconify-icon icon="mdi:message-reply-text-outline"></iconify-icon></span><span class="l">retroalimentación en cada respuesta, aciertes o no</span></div>
+            </div>
             <button class="ova-evalquiz__btn ova-evalquiz__btn--primary" data-evalquiz-go="1">Comenzar <iconify-icon icon="mdi:arrow-right"></iconify-icon></button>
+            <p class="ova-eval__ayuda">También puedes moverte con las flechas del teclado.</p>
           </div>
         </div>
 
-        <div class="ova-evalquiz__slide" data-slide="a1">
+        <!-- Pregunta 1 del banco · Referencia: Tema 1.2  |  Competencia: Verificar requisitos del conductor · clave A -->
+        <div class="ova-evalquiz__slide" data-slide="sm-1" data-section="Selección múltiple" data-section-color="acento">
           <div class="ova-eval__cuerpo">
-            <div data-ova-hueco="actividad 1 del documento de evaluación: tema, enunciado, opciones y retroalimentación literales"></div>
+            <span class="ova-eval__tema">Asignación de moto en una empresa</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Una empresa asignará una motocicleta de 200 cc a una persona que tiene licencia A1 y experiencia conduciendo motos pequeñas. La persona insiste en que no necesita cambiar su categoría porque conoce la ruta.</p>
+              <h3 class="ova-quiz__question">¿Qué debe decidir la empresa antes de autorizar el desplazamiento?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="true"><strong>A.</strong> Exigir habilitación A2 para esa motocicleta y verificar los demás documentos vigentes.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Autorizar el viaje, dado que la experiencia suple la diferencia entre A1 y A2.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Permitir el desplazamiento solo por vías internas y luego continuar hacia la calle.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Sustituir la licencia por una autorización escrita del jefe de área.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="La categoría A1 cubre hasta 125 cc; por encima de ese cilindraje corresponde A2. La experiencia no sustituye la habilitación." data-wrong="La categoría A1 cubre hasta 125 cc; por encima de ese cilindraje corresponde A2. La experiencia no sustituye la habilitación."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 2 del banco · Referencia: Tema 1.2  |  Competencia: Aplicar gestión preventiva · clave B -->
+        <div class="ova-evalquiz__slide" data-slide="sm-2" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Decisión corporativa de seguridad vial</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Una compañía administra conductores que hacen diligencias en moto. La gerencia quiere reducir siniestros y propone limitar la gestión a entregar cascos nuevos una vez al año.</p>
+              <h3 class="ova-quiz__question">¿Qué enfoque responde mejor al manejo organizacional del riesgo vial?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Limitar la prevención a entregar cascos y exigir que cada conductor responda por los siniestros.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>B.</strong> Incorporar desplazamientos, revisión de vehículos, capacitación y rutas en la gestión del PESV, además de la protección personal.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Evitar programar rutas porque cualquier planificación interfiere con el criterio del conductor.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Sustituir el análisis del riesgo vial por la firma de una declaración de experiencia.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="El PESV articula controles organizacionales; el EPP reduce las consecuencias, pero por sí solo no elimina el peligro." data-wrong="El PESV articula controles organizacionales; el EPP reduce las consecuencias, pero por sí solo no elimina el peligro."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 3 del banco · Referencia: Tema 1.3  |  Competencia: Aplicar señalización vial · clave D -->
+        <div class="ova-evalquiz__slide" data-slide="sm-3" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Obra en un cruce habitual</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> La ruta habitual de un mensajero pasa por una intersección con obras. Una señal naranja anuncia desvío y la zona está delimitada con conos, aunque el carril que conoce parece transitable.</p>
+              <h3 class="ova-quiz__question">¿Qué decisión demuestra interpretación adecuada de la señalización?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Pasar entre los conos porque el carril habitual sigue pavimentado.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Interpretar el color naranja como una recomendación para los vehículos pesados.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Acelerar para salir más rápido del área intervenida sin seguir el desvío.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>D.</strong> Seguir el desvío indicado y adaptar el desplazamiento a la intervención temporal de la vía.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="La señalización de obra modifica temporalmente las condiciones de circulación y debe respetarse." data-wrong="La señalización de obra modifica temporalmente las condiciones de circulación y debe respetarse."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 4 del banco · Referencia: Tema 1.2  |  Competencia: Comprobar habilitación documental · clave D -->
+        <div class="ova-evalquiz__slide" data-slide="sm-4" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Alcance de una licencia de carro</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Un colaborador tiene licencia B1 y lleva años manejando automóvil. Se ofrece a reemplazar a un mensajero ausente usando una motocicleta de 110 cc de la empresa.</p>
+              <h3 class="ova-quiz__question">¿Qué debe verificar el responsable antes de asignarle la motocicleta?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Que haya conducido automóvil al menos tres años, aunque no tenga licencia de moto.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Que firme el registro de salida, que basta para circular en motocicleta.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Que la motocicleta tenga licencia de tránsito, sin revisar la licencia del colaborador.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>D.</strong> Que tenga licencia de motocicleta de categoría A1 o una habilitación superior aplicable.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="Una licencia de automóvil no habilita por sí misma para motocicletas; la categoría corresponde al tipo y cilindraje." data-wrong="Una licencia de automóvil no habilita por sí misma para motocicletas; la categoría corresponde al tipo y cilindraje."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 5 del banco · Referencia: Tema 1.3  |  Competencia: Resolver prelación en intersecciones · clave A -->
+        <div class="ova-evalquiz__slide" data-slide="sm-5" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Moto en una glorieta</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Una motociclista llega a una glorieta desde una vía secundaria. Ya circula un vehículo dentro de ella y un compañero le indica que entre primero por ser más pequeña y ágil.</p>
+              <h3 class="ova-quiz__question">¿Qué conducta es correcta?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="true"><strong>A.</strong> Ceder el paso a quien ya circula dentro de la glorieta e incorporarse cuando exista un espacio seguro.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Entrar inmediatamente porque una motocicleta ocupa menos espacio.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Dar prioridad al vehículo que llegue más rápido, aunque esté fuera de la glorieta.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Pitar dos veces y pasar antes del vehículo que ya circula.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="En una glorieta tiene prelación quien ya circula dentro; la maniobra debe realizarse con margen suficiente." data-wrong="En una glorieta tiene prelación quien ya circula dentro; la maniobra debe realizarse con margen suficiente."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 6 del banco · Referencia: Tema 2.1  |  Competencia: Diagnosticar aptitud preoperacional · clave D -->
+        <div class="ova-evalquiz__slide" data-slide="sm-6" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Fuga detectada al iniciar la jornada</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Una motociclista observa una mancha de líquido bajo su moto y comprueba que uno de los depósitos está por debajo del mínimo. Tiene una cita cercana y planea rellenar el nivel al regreso.</p>
+              <h3 class="ova-quiz__question">¿Qué decisión corresponde a la inspección preoperacional?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Agregar líquido y salir sin revisar qué originó la pérdida.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Circular solo a baja velocidad para reducir el impacto de la fuga.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Evitar frenar bruscamente, porque eso compensa una pérdida de fluido.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>D.</strong> No salir hasta localizar y corregir la fuga y confirmar que los fluidos están en condiciones.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="Las fugas o niveles bajo el mínimo son señales de no salida y requieren corrección antes de operar." data-wrong="Las fugas o niveles bajo el mínimo son señales de no salida y requieren corrección antes de operar."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 7 del banco · Referencia: Tema 2.1  |  Competencia: Reconocer condiciones de no salida · clave C -->
+        <div class="ova-evalquiz__slide" data-slide="sm-7" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Revisión de la cadena</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> En la inspección de una motocicleta de transmisión por cadena, un auxiliar detecta eslabones dañados y una holgura considerable. El motor funciona y el conductor quiere salir.</p>
+              <h3 class="ova-quiz__question">¿Qué medida se debe tomar?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Usar la moto hasta que la cadena produzca ruido perceptible.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Lubricar superficialmente la cadena y evitar revisarla de nuevo.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>C.</strong> Suspender el trayecto y solicitar la corrección del estado de la transmisión.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Aumentar la aceleración para mantener la cadena siempre tensa.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="La inspección incluye estado, tensión y lubricación de la transmisión; eslabones dañados o holgura excesiva impiden salir." data-wrong="La inspección incluye estado, tensión y lubricación de la transmisión; eslabones dañados o holgura excesiva impiden salir."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 8 del banco · Referencia: Tema 2.2  |  Competencia: Evaluar seguridad del casco · clave D -->
+        <div class="ova-evalquiz__slide" data-slide="sm-8" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Casco con historial desconocido</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> A una nueva contratista le prestan un casco que parece limpio y certificado, pero la persona dueña no recuerda si sufrió impactos fuertes. La contratista tiene su propio casco certificado, bien ajustado y sin golpes.</p>
+              <h3 class="ova-quiz__question">¿Cuál alternativa es más segura?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Elegir el casco prestado por ser visiblemente más nuevo.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Usar cualquiera de los dos sin abrochar, pues ambos parecen resistentes.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Usar el casco prestado solo por trayectos cortos y reservar el propio para carretera.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>D.</strong> Usar el casco propio en buen estado, de talla adecuada y con la correa bien abrochada.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="Un casco con posible daño previo puede haber perdido protección interior; la talla, certificación y ajuste siguen siendo esenciales." data-wrong="Un casco con posible daño previo puede haber perdido protección interior; la talla, certificación y ajuste siguen siendo esenciales."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 9 del banco · Referencia: Tema 2.4  |  Competencia: Adaptar conducción con acompañante · clave B -->
+        <div class="ova-evalquiz__slide" data-slide="sm-9" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Acompañante con carga adicional</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Una mensajera va a llevar a un acompañante por primera vez. Ambos tienen casco, pero el acompañante lleva un paquete voluminoso que le impide sujetarse y apoyar bien los pies en los posapiés.</p>
+              <h3 class="ova-quiz__question">¿Qué debe decidir antes de arrancar?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Salir despacio y pedirle que sostenga el paquete en vez de sujetarse.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>B.</strong> Reorganizar el transporte para que el acompañante pueda sujetarse y mantener los pies en los posapiés todo el trayecto.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Pedirle que deje los pies colgando si así logra sostener el paquete.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Hacer el recorrido sin verificar que el acompañante pueda estabilizarse.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="El acompañante debe conservar apoyo y sujeción; el peso adicional cambia la estabilidad y el frenado de la moto." data-wrong="El acompañante debe conservar apoyo y sujeción; el peso adicional cambia la estabilidad y el frenado de la moto."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 10 del banco · Referencia: Tema 2.3  |  Competencia: Elegir medidas de visibilidad · clave B -->
+        <div class="ova-evalquiz__slide" data-slide="sm-10" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Protección al oscurecer</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Un trabajador sale de una sede a las 5:50 p. m. y calcula que estará en carretera después de las 6:00 p. m. Tiene casco, chaqueta oscura y luces operativas, pero dejó la prenda reflectiva en casa.</p>
+              <h3 class="ova-quiz__question">¿Qué preparación corresponde antes de salir?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Salir sin prenda reflectiva porque la luz de la tarde aún es suficiente.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>B.</strong> Conseguir y usar la prenda reflectiva requerida para ese horario, además del casco y luces operativas.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Confiar en la luz trasera y reducir la velocidad sin modificar su protección.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Esperar a que oscurezca por completo para ponerse únicamente una chaqueta clara.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="El curso señala prenda reflectiva para conductor y acompañante entre 18:00 y 6:00 y cuando la visibilidad sea escasa." data-wrong="El curso señala prenda reflectiva para conductor y acompañante entre 18:00 y 6:00 y cuando la visibilidad sea escasa."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 11 del banco · Referencia: Tema 3.1  |  Competencia: Controlar factor humano · clave C -->
+        <div class="ova-evalquiz__slide" data-slide="sm-11" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Jornada con fatiga acumulada</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Una repartidora ha realizado varios trayectos sin pausa. Se equivoca dos veces de calle, bosteza continuamente y tiene dificultad para concentrarse. La siguiente entrega es urgente.</p>
+              <h3 class="ova-quiz__question">¿Qué decisión prioriza el autocuidado?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Abrir la visera para que el viento la mantenga alerta mientras maneja.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Incrementar la velocidad para terminar la tarea antes de dormirse.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>C.</strong> Detenerse en un lugar seguro, descansar y reorganizar la entrega antes de continuar.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Escuchar música a volumen alto para evitar que aparezcan los microsueños.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="La fatiga y el microsueño deterioran la atención; detener la conducción y descansar reduce el riesgo." data-wrong="La fatiga y el microsueño deterioran la atención; detener la conducción y descansar reduce el riesgo."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 12 del banco · Referencia: Tema 3.1  |  Competencia: Planear desplazamiento seguro · clave A -->
+        <div class="ova-evalquiz__slide" data-slide="sm-12" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Riesgo en una ruta nocturna</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> A un mensajero le asignan una ruta nocturna larga. Identifica que al final suele estar cansado, la vía tiene poca iluminación y no conoce dónde podría realizar pausas.</p>
+              <h3 class="ova-quiz__question">¿Qué medida preventiva conviene adoptar antes del recorrido?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="true"><strong>A.</strong> Planear la ruta con lugares seguros para descansar y ajustar el horario para no conducir fatigado.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Salir sin programación porque de noche hay menos tráfico.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Usar exclusivamente la luz alta durante todo el trayecto.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Aumentar la velocidad para llegar antes del momento de mayor cansancio.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="La planificación de ruta y pausas es un control del factor humano y de las condiciones de visibilidad." data-wrong="La planificación de ruta y pausas es un control del factor humano y de las condiciones de visibilidad."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 13 del banco · Referencia: Tema 3.3  |  Competencia: Adaptar técnica a condiciones de vía · clave A -->
+        <div class="ova-evalquiz__slide" data-slide="sm-13" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Gravilla a la entrada de una curva</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Un motociclista observa grava suelta en la entrada de una curva. Tiene espacio suficiente para reducir la velocidad antes de llegar, y detrás no circulan vehículos muy próximos.</p>
+              <h3 class="ova-quiz__question">¿Qué conducta ofrece mayor margen de seguridad?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="true"><strong>A.</strong> Disminuir la velocidad antes de la zona suelta y cruzarla con movimientos suaves.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Acelerar sobre la gravilla para pasar en menos tiempo.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Frenar con fuerza mientras la moto está inclinada sobre la gravilla.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Cambiar de trayectoria bruscamente justo al entrar a la curva.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="Las superficies sueltas reducen el agarre; se ingresa con velocidad controlada y sin maniobras abruptas." data-wrong="Las superficies sueltas reducen el agarre; se ingresa con velocidad controlada y sin maniobras abruptas."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 14 del banco · Referencia: Tema 3.2  |  Competencia: Decidir ante baja visibilidad · clave B -->
+        <div class="ova-evalquiz__slide" data-slide="sm-14" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Ruta con niebla intermitente</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Una técnica cruza una vía montañosa. La niebla empeora y ya no distingue con claridad la línea del borde ni los vehículos más próximos. Su entrega tiene un plazo fijo.</p>
+              <h3 class="ova-quiz__question">¿Cuál es la actuación más segura?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Acelerar para salir del banco de niebla antes del tiempo previsto.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>B.</strong> Buscar una detención segura fuera de la calzada y esperar a que la visibilidad permita continuar.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Encender la luz alta para iluminar lo más lejos posible.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Mantener la velocidad habitual y usar el pito continuamente.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="Si la niebla impide circular con visibilidad suficiente, el curso recomienda detenerse fuera de la calzada." data-wrong="Si la niebla impide circular con visibilidad suficiente, el curso recomienda detenerse fuera de la calzada."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 15 del banco · Referencia: Tema 3.1  |  Competencia: Aplicar límites y adaptar velocidad · clave C -->
+        <div class="ova-evalquiz__slide" data-slide="sm-15" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Cruce frente a zona residencial</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Un motociclista atraviesa una zona residencial con peatones saliendo de sus viviendas. La calzada es ancha, pero no hay señal que indique un límite superior.</p>
+              <h3 class="ova-quiz__question">¿Qué criterio debe prevalecer?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Circular a 50 km/h por tratarse de una calle pavimentada.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Circular a 60 km/h siempre que los peatones caminen por la acera.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>C.</strong> Respetar el límite general de 30 km/h de la zona residencial y reducirlo si las condiciones lo requieren.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Escoger cualquier velocidad mientras la vía no tenga radares.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="El curso establece 30 km/h en zonas residenciales y escolares; el entorno puede exigir ir incluso más despacio." data-wrong="El curso establece 30 km/h en zonas residenciales y escolares; el entorno puede exigir ir incluso más despacio."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 16 del banco · Referencia: Tema 4.1  |  Competencia: Anticipar riesgos de terceros · clave B -->
+        <div class="ova-evalquiz__slide" data-slide="sm-16" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Bus detenido junto al andén</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Una motociclista va a pasar junto a un bus detenido cerca de un paradero. No ve con claridad la acera ni sabe si algún peatón cruzará por delante del bus.</p>
+              <h3 class="ova-quiz__question">¿Cómo debe ajustar su conducción?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Acelerar para salir rápido de la zona oculta por el bus.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>B.</strong> Reducir la velocidad, aumentar la observación y conservar espacio para detenerse si aparece un peatón.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Confiar en que los peatones esperarán a que el bus se retire.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Adelantar pegada al bus para protegerse de los vehículos de atrás.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="Los vehículos grandes y detenidos pueden ocultar peatones; conducir defensivamente implica anticipar esa posibilidad." data-wrong="Los vehículos grandes y detenidos pueden ocultar peatones; conducir defensivamente implica anticipar esa posibilidad."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 17 del banco · Referencia: Tema 4.1  |  Competencia: Aplicar distancia de seguimiento · clave A -->
+        <div class="ova-evalquiz__slide" data-slide="sm-17" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Tránsito con piso mojado</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Un conductor suele dejar tres segundos respecto al carro que lo antecede. Hoy llueve, hay menor adherencia y el tráfico avanza con frenadas frecuentes.</p>
+              <h3 class="ova-quiz__question">¿Qué modificación corresponde a la regla práctica de seguimiento?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="true"><strong>A.</strong> Ampliar la separación, por ejemplo a seis segundos, y frenar con anticipación.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Mantener tres segundos porque el límite legal nunca cambia con el clima.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Acortar la distancia para evitar que otro vehículo ingrese al carril.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Usar únicamente el freno trasero y conservar la separación habitual.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="El curso propone al menos tres segundos en condiciones favorables y aumentar la separación con lluvia o baja visibilidad." data-wrong="El curso propone al menos tres segundos en condiciones favorables y aumentar la separación con lluvia o baja visibilidad."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 18 del banco · Referencia: Tema 4.2  |  Competencia: Priorizar maniobra ante falla · clave C -->
+        <div class="ova-evalquiz__slide" data-slide="sm-18" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Motor acelerado sin control</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Durante una práctica supervisada, el acelerador de la moto queda atascado y el motor sigue impulsando la motocicleta. El camino permite desacelerar sin obstaculizar a otros vehículos.</p>
+              <h3 class="ova-quiz__question">¿Qué secuencia de acciones debe aplicar según el curso?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Frenar solo con el trasero mientras mantiene acoplado el motor y acelera para compensar.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Soltar el manubrio brevemente para intentar destrabar el acelerador con ambas manos.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>C.</strong> Accionar el clutch, cortar el motor con el interruptor, frenar progresivamente y orillarse sin volver a encender hasta revisión.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Continuar hasta encontrar una pendiente ascendente para detenerse por falta de potencia.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="El curso plantea desacoplar la transmisión, cortar el motor y frenar con progresividad para detenerse en un lugar seguro." data-wrong="El curso plantea desacoplar la transmisión, cortar el motor y frenar con progresividad para detenerse en un lugar seguro."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 19 del banco · Referencia: Tema 4.3  |  Competencia: Aplicar reporte organizacional · clave C -->
+        <div class="ova-evalquiz__slide" data-slide="sm-19" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Siniestro en desplazamiento laboral</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Un colaborador sufre un choque leve, sin lesión aparente, mientras entrega documentos entre sedes por orden de su jefe. Tras registrar el evento y quedar a salvo, piensa no contarlo porque puede continuar trabajando.</p>
+              <h3 class="ova-quiz__question">¿Qué decisión se ajusta al manejo preventivo de la organización?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Ocultarlo porque no se evidencian lesiones y el vehículo sigue funcionando.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Esperar a que un tercero presente una queja antes de informar a la organización.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>C.</strong> Informar el incidente al responsable de la empresa para su registro, análisis y medidas preventivas.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>D.</strong> Reportarlo únicamente al proveedor de combustible al finalizar la jornada.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="Los incidentes ocurridos en labores del trabajo también deben reportarse y analizarse para evitar su repetición." data-wrong="Los incidentes ocurridos en labores del trabajo también deben reportarse y analizarse para evitar su repetición."></div>
+            </div>
+          </div>
+        </div>
+        <!-- Pregunta 20 del banco · Referencia: Tema 4.3  |  Competencia: Secuenciar decisiones de primera respuesta · clave D -->
+        <div class="ova-evalquiz__slide" data-slide="sm-20" data-section="Selección múltiple" data-section-color="acento">
+          <div class="ova-eval__cuerpo">
+            <span class="ova-eval__tema">Atención segura de un lesionado</span>
+            <div class="ova-quiz">
+              <p class="ova-eval__contexto"><strong>Contexto:</strong> Tras un siniestro, una motociclista observa a una persona consciente que manifiesta dolor fuerte de espalda. La zona está señalizada y la ayuda médica ha sido activada.</p>
+              <h3 class="ova-quiz__question">¿Qué conducta corresponde mientras llega el personal de emergencias?</h3>
+              <div class="ova-quiz__opts">
+                <button class="ova-quiz__opt" data-correct="false"><strong>A.</strong> Sentarla para que observe cómo está su espalda.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>B.</strong> Retirarle el casco y hacer que gire la cabeza para valorar el cuello.</button>
+                <button class="ova-quiz__opt" data-correct="false"><strong>C.</strong> Subirla a un vehículo particular aunque no exista peligro inmediato.</button>
+                <button class="ova-quiz__opt" data-correct="true"><strong>D.</strong> Acompañarla y evitar moverla innecesariamente, vigilando que el lugar continúe seguro.</button>
+              </div>
+              <div class="ova-quiz__feedback" data-correct="No se debe agravar una posible lesión de columna mediante movimientos innecesarios; la atención profesional debe ser prioritaria." data-wrong="No se debe agravar una posible lesión de columna mediante movimientos innecesarios; la atención profesional debe ser prioritaria."></div>
+            </div>
           </div>
         </div>
 
@@ -31,7 +376,7 @@
         </div>
 
         <div class="ova-evalquiz__nav" data-evalquiz-nav>
-          <button class="ova-evalquiz__btn ova-evalquiz__btn--prev" data-evalquiz-prev aria-label="Actividad anterior" title="Anterior"><iconify-icon icon="mdi:arrow-left"></iconify-icon></button>
+          <button class="ova-evalquiz__btn ova-evalquiz__btn--prev" data-evalquiz-prev aria-label="Pregunta anterior" title="Anterior"><iconify-icon icon="mdi:arrow-left"></iconify-icon></button>
           <div class="ova-evalquiz__progress-bar"><div class="ova-evalquiz__progress-fill" data-evalquiz-progress></div></div>
           <span class="ova-evalquiz__counter" data-evalquiz-counter></span>
           <button class="ova-evalquiz__btn ova-evalquiz__btn--primary" data-evalquiz-next>Siguiente <iconify-icon icon="mdi:arrow-right"></iconify-icon></button>
