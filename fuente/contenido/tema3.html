@@ -1,0 +1,108 @@
+<style>
+  /* DISEÑO (como livianos tema2, arquitecto 2026-11-20): las figuras dentro del acordeón al mismo
+     ancho, con tope de 640 px */
+  .ova-acordeon__body-inner > .ova-figura--plana img { width: 100%; max-width: 640px; }
+  /* DISEÑO (revisión 2026-12-01): la ilustración de 3.3 deja 40 px hasta el «Dato curioso», como los
+     remates de 3.1 y 3.2. Sin pie, como las figuras de Waygroup (arquitecto) */
+  .wg-ilu-33{ margin-bottom:40px; }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Factores de riesgo y autocuidado del motociclista</h1>
+      </header>
+
+      <!-- Situación de partida · el texto es el cuadro (tabla 1×1) del Word bajo «Situación de partida:».
+           El caso se resuelve dentro del ítem «Alcohol» (3.1): no lleva panel de cierre -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">Al salir de la integración de fin de mes, un operario asegura que dos cervezas “no le hacen nada” y que el camino a la casa lo hace “de memoria”. Arranca la moto mientras sus compañeros se despiden. Seguramente has oído algo parecido más de una vez. ¿Qué dice la ley colombiana sobre esas dos cervezas?</p>
+      </div>
+
+      <!-- La jerarquía de controles: párrafo literal (arquitecto 2026-12-01: no se parte en stepper) -->
+      <p data-reveal>En la matriz de peligros de la empresa, elaborada con la GTC 45, conducir por la vía se clasifica como un peligro de condiciones de seguridad: accidentes de tránsito. Para controlarlo, el Decreto 1072 de 2015 (art. 2.2.4.6.24) fija un orden: primero, eliminar los desplazamientos innecesarios; después, sustituir la moto por un medio más protegido cuando sea posible; luego, los controles de ingeniería, como motos con frenos ABS y luces en buen estado; después, los controles administrativos, como el PESV, la planeación de rutas y horarios, las pausas y la capacitación; y, por último, los elementos de protección personal, que reducen la gravedad de las lesiones, aunque no evitan el siniestro.</p>
+
+      <!-- ════ Sección {{NUM}}.1 · tema3-1 ════ -->
+      <section class="ova-seccion" id="tema3-1" data-reveal>
+        <h2 class="ova-seccion__titulo">El factor humano</h2>
+      </section>
+
+      <p data-reveal>Entre las principales hipótesis de los siniestros viales que registra el Observatorio Nacional de Seguridad Vial están el exceso de velocidad, la desobediencia de las señales y la conducción en estado de embriaguez. A ellas se suman la distracción, la fatiga y el afán. Todas dependen de una decisión del conductor:</p>
+
+      <!-- El DI: "Acordeón" (cinco ítems) -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Velocidad</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">Sobre la velocidad, la Ley 2251 de 2022 modificó los artículos 106 y 107 del Código y fijó un máximo de 50 km/h en vías urbanas y de 30 km/h en zonas escolares y residenciales; en carreteras nacionales y departamentales el límite general es de 90 km/h, y solo en dobles calzadas diseñadas sin pasos peatonales puede llegar a 120 km/h. La señal de velocidad del tramo siempre prevalece cuando indica un límite menor. A mayor velocidad, más distancia se necesita para frenar y más grave es el golpe.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Alcohol</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">El alcohol altera la percepción, la coordinación y el juicio, y lo hace antes de que la persona lo note. La Ley 1696 de 2013 clasifica la alcoholemia por grados, medidos en miligramos de etanol por cada 100 mililitros de sangre: grado cero, de 20 a 39; primer grado, de 40 a 99; segundo grado, de 100 a 149; y tercer grado, desde 150. Desde el grado cero, la sanción incluye la suspensión de la licencia por un año, una multa de 90 salarios mínimos diarios legales vigentes (SMDLV), que hoy se liquida en Unidades de Valor Básico (UVB) (Ley 2294 de 2023, art. 313), la inmovilización de la moto y 20 horas de acciones comunitarias; las sanciones aumentan con cada grado y con la reincidencia. Negarse a la prueba de alcoholemia acarrea la sanción más alta del artículo 152 del Código. Conducir bajo el efecto de sustancias psicoactivas también se sanciona con la Ley 1696 de 2013. Dos cervezas, como las del operario de la situación de partida, pueden ser suficientes para superar el grado cero y, según el peso, el tiempo transcurrido y la comida, llegar al primer grado. La única cantidad segura para conducir es cero.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Distracción</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La distracción es otro factor frecuente. Manipular el celular, escribir mensajes o ir con audífonos quita la atención de la vía y del sonido del tránsito, que para el motociclista es una fuente de información.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">04</span> <strong>Fatiga - Microsueño</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La fatiga reduce la capacidad de reacción y puede terminar en microsueño, un episodio involuntario de sueño de pocos segundos. A 60 km/h, una moto avanza cerca de 17 metros por segundo, así que tres segundos de microsueño equivalen a unos 50 metros sin nadie al mando.</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">05</span> <strong>Afán</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">El afán completa la lista. Quien sale tarde tiende a compensar el tiempo con velocidad y maniobras arriesgadas, por eso conviene planear la ruta con anticipación y salir con tiempo suficiente para sortear imprevistos.</div></div>
+        </div>
+      </div>
+
+      <div class="ova-callout" style="margin-top:24px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Algunos antialérgicos, relajantes musculares y analgésicos fuertes producen somnolencia. Antes de conducir, revisa la advertencia del empaque o consulta al médico o al farmacéutico.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema3-2 ════ -->
+      <section class="ova-seccion" id="tema3-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Factores climáticos</h2>
+      </section>
+
+      <p data-reveal>El exceso de calor o de frío aumenta los errores al conducir, porque el cuerpo gasta energía en regular su temperatura y la concentración disminuye. Conviene hidratarse, hacer pausas y usar prendas adecuadas al clima, sin quitarse los elementos de protección.</p>
+
+      <!-- El DI: "Acordeón" (dos ítems; manda el rótulo). Figuras 8 y 9 del diseñador dentro de su ítem,
+           antes del párrafo, en el orden del Word (como livianos tema2) -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Lluvia</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner"><figure class="ova-figura ova-figura--plana">
+  <img src="assets/img/curso/figura-08-lluvia.webp" alt="Motociclista bajo la lluvia en una curva; detalles del visor con gotas que reducen la visibilidad y de la llanta sobre una capa de agua; abajo, un charco que esconde un hueco, una maniobra brusca sobre el charco (incorrecto), la moto que lo evita con suavidad (correcto) y la mano que acciona el freno con suavidad." />
+</figure><p style="margin:0;">La lluvia reduce la visibilidad y la adherencia de las llantas. Sobre una capa de agua puede presentarse hidroplaneo, que ocurre cuando la llanta deja de tocar el pavimento y la moto pierde la dirección y el frenado. Ante la lluvia, se reduce la velocidad, se frena con suavidad y con anticipación. Los charcos merecen atención propia, porque pueden esconder un hueco profundo; lo seguro es reducir la velocidad y, si es posible, evitarlos sin maniobras bruscas.</p></div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Niebla</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner"><figure class="ova-figura ova-figura--plana">
+  <img src="assets/img/curso/figura-09-niebla.webp" alt="Motociclista con la luz baja encendida en una vía con niebla; la vista desde el manubrio con la niebla densa; la moto detenida fuera de la calzada, junto a la barrera, con las luces encendidas." />
+</figure><p style="margin:0;">La niebla reduce el campo visual y, cuando es densa, puede impedir continuar con seguridad. La respuesta es reducir la velocidad, aumentar la distancia con el vehículo de adelante y usar la luz baja (y las antiniebla, si la moto las tiene), nunca la alta, porque se refleja en la niebla y encandila. Si la visibilidad no permite avanzar, detente en un lugar seguro fuera de la calzada, con las luces encendidas para que te vean.</p></div></div>
+        </div>
+      </div>
+
+      <div class="ova-callout ova-callout--success" style="margin-top:24px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">Con lluvia, niebla o piso suelto, ajustar la velocidad a esas condiciones, aunque quede muy por debajo del máximo que indica la señal.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.3 · tema3-3 ════ -->
+      <section class="ova-seccion" id="tema3-3" data-reveal>
+        <h2 class="ova-seccion__titulo">Estado de la vía</h2>
+      </section>
+
+      <p data-reveal>El trazado y el estado de la vía influyen en la siniestralidad. Para una moto, que se apoya sobre dos pequeñas zonas de contacto, la arena, la gravilla, la tierra suelta, el aceite derramado, la pintura mojada y los huecos son peligros serios, y se pasan con la velocidad ya reducida y sin movimientos bruscos. También lo son los animales en la vía, que pueden obligar a detenerse hasta que despejen el paso, los niños que juegan cerca de la calzada y las obras civiles.</p>
+
+      <!-- Ilustración de cuerpo (agente ilustrador, guion en insumos/ILUSTRACIONES.md · tema3 · 3.3;
+           pedida y aprobada por el arquitecto 2026-12-01). Capa editorial. -->
+      <figure class="ova-figura ova-figura--plana wg-ilu-33" data-reveal>
+        <picture>
+          <source media="(max-width: 600px)" srcset="assets/img/curso/ilustracion-estado-via-movil.svg" />
+          <img src="assets/img/curso/ilustracion-estado-via.svg" alt="Una moto de perfil sobre la vía. Solo dos pequeñas zonas de contacto, una bajo cada llanta, la apoyan en el piso. Más adelante, en la misma vía, los peligros del piso: arena, gravilla, tierra suelta, aceite derramado, pintura mojada y huecos." />
+        </picture>
+      </figure>
+
+      <div class="ova-callout" style="margin-top:24px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">El 55 % de los usuarios de moto que murieron en el año 2024 (2.803 personas) chocó contra un objeto fijo o contra otra moto, o sufrió una caída o un volcamiento (Observatorio Nacional de Seguridad Vial, cifras preliminares con corte a diciembre de 2024, citadas por El Tiempo, 2025).</p></div>
+      </div>

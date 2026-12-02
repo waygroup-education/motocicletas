@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 820" width="600" height="820" role="img"
+     aria-label="Una moto de perfil sobre la vía. Solo dos pequeñas zonas de contacto, una bajo cada llanta, la apoyan en el piso. Más adelante, en la misma vía, los peligros del piso: arena, gravilla, tierra suelta, aceite derramado, pintura mojada y huecos.">
+  <!-- Ilustración explicativa · Waygroup · Seguridad vial para motociclistas, tema 3, sección 3.3 (cuerpo)
+       VARIANTE MÓVIL de ilustracion-estado-via.svg (1200×420): mismo guion, mismas formas, mismos colores;
+       la moto arriba y los seis peligros en dos columnas, para que los rótulos se lean a 390 px.
+       Concepto (DI 3.3): «Para una moto, que se apoya sobre dos pequeñas zonas de contacto, la arena,
+       la gravilla, la tierra suelta, el aceite derramado, la pintura mojada y los huecos son peligros serios».
+       Guion en insumos/ILUSTRACIONES.md. Naranja (acento del preset waygroup) = las dos zonas de contacto.
+       No dibuja animales, niños ni obras (segunda idea del párrafo, queda en el texto) ni el charco que
+       esconde un hueco (Figura 8). Familia: las ilustraciones de manejo-seguro-montacargas. -->
+  <defs>
+    <linearGradient id="ilu-estado-via-fondo" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%"   stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#EEF4F8"/>
+    </linearGradient>
+    <pattern id="ilu-estado-via-puntos-navy" width="18" height="18" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2.2" fill="#0F2B47"/>
+    </pattern>
+    <pattern id="ilu-estado-via-grano" width="7" height="6" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.3" fill="#94A3B8"/>
+      <circle cx="5.5" cy="5" r="1" fill="#64748B"/>
+    </pattern>
+
+    <!-- La moto de perfil (horquilla delantera, manubrio, motor, posapiés), con su conductor en postura de conducción (manos en el manubrio, pie en el posapiés), mirando a la derecha. Ruedas en (110,256) y (300,256),
+         radio 44: tocan el suelo en y=300. Lo único en naranja: las dos pequeñas zonas de contacto. -->
+    <g id="ilu-estado-via-moto">
+      <!-- Ruedas -->
+      <circle cx="110" cy="256" r="44" fill="#0B1B26" stroke="#F1F6F9" stroke-width="7"/>
+      <circle cx="110" cy="256" r="14" fill="#CBD5E1"/>
+      <circle cx="300" cy="256" r="44" fill="#0B1B26" stroke="#F1F6F9" stroke-width="7"/>
+      <circle cx="300" cy="256" r="14" fill="#CBD5E1"/>
+      <!-- Guardabarros trasero, basculante y amortiguador -->
+      <path d="M70 226 A50 50 0 0 1 124 204" fill="none" stroke="#0F2B47" stroke-width="6" stroke-linecap="round"/>
+      <line x1="110" y1="256" x2="194" y2="228" stroke="#0F2B47" stroke-width="10" stroke-linecap="round"/>
+      <line x1="150" y1="188" x2="134" y2="242" stroke="#475569" stroke-width="7" stroke-linecap="round"/>
+      <!-- Escape -->
+      <path d="M220 244 Q212 262 186 262 L150 260" fill="none" stroke="#94A3B8" stroke-width="8" stroke-linecap="round"/>
+      <path d="M158 252 L104 240 Q96 246 100 254 L154 266 Z" fill="#94A3B8"/>
+      <!-- Motor -->
+      <path d="M186 190 L252 190 L246 236 Q242 248 228 248 L198 248 Q184 248 184 236 Z" fill="#1E3A5A"/>
+      <g stroke="#3B6A8A" stroke-width="3" stroke-linecap="round">
+        <line x1="198" y1="202" x2="238" y2="202"/><line x1="197" y1="212" x2="237" y2="212"/><line x1="196" y1="222" x2="236" y2="222"/>
+      </g>
+      <!-- Colín, asiento y tanque -->
+      <path d="M134 176 L92 166 Q84 170 90 180 L130 194 Z" fill="#0F2B47"/>
+      <rect x="84" y="166" width="10" height="7" rx="2" fill="#94A3B8"/>
+      <path d="M200 174 L136 176 Q122 178 124 190 L200 192 Z" fill="#1E293B"/>
+      <path d="M264 158 Q244 144 208 148 Q192 150 190 166 L196 190 L254 188 Z" fill="#0F2B47"/>
+      <path d="M214 154 Q240 152 256 160" fill="none" stroke="#3B6A8A" stroke-width="4" stroke-linecap="round"/>
+      <!-- Horquilla delantera (dos barras) y tija -->
+      <line x1="298" y1="256" x2="264" y2="146" stroke="#0F2B47" stroke-width="13" stroke-linecap="round"/>
+      <line x1="303" y1="250" x2="272" y2="150" stroke="#3B6A8A" stroke-width="4" stroke-linecap="round"/>
+      <rect x="256" y="140" width="22" height="10" rx="3" fill="#1E3A5A" transform="rotate(-17 267 145)"/>
+      <!-- Farola y guardabarros delantero -->
+      <path d="M278 160 L294 164 Q300 174 292 184 L280 180 Z" fill="#CBD5E1"/>
+      <path d="M262 232 A46 46 0 0 1 336 220" fill="none" stroke="#0F2B47" stroke-width="6" stroke-linecap="round"/>
+      <!-- Manubrio -->
+      <path d="M264 142 L258 124 L240 122" fill="none" stroke="#334155" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Posapiés -->
+      <rect x="190" y="244" width="22" height="7" rx="3" fill="#475569"/>
+      <!-- Conductor: pierna (muslo sobre el tanque, pie en el posapiés) -->
+      <line x1="164" y1="180" x2="222" y2="184" stroke="#334155" stroke-width="20" stroke-linecap="round"/>
+      <line x1="222" y1="184" x2="206" y2="234" stroke="#334155" stroke-width="16" stroke-linecap="round"/>
+      <path d="M196 230 L216 230 Q226 238 222 246 L196 246 Z" fill="#1E293B"/>
+      <!-- Torso inclinado hacia el manubrio -->
+      <path d="M146 182 Q144 142 178 110 L204 104 Q220 112 212 128 L190 184 Z" fill="#334155"/>
+      <!-- Brazo: hombro, codo, mano en el puño -->
+      <path d="M202 114 L224 142 L242 126" fill="none" stroke="#334155" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+      <circle cx="244" cy="124" r="7" fill="#1E293B"/>
+      <!-- Casco con visera -->
+      <circle cx="208" cy="84" r="22" fill="#334155"/>
+      <path d="M214 74 L229 76 Q233 86 227 96 L214 94 Z" fill="#1E3A5A"/>
+      <!-- Las dos pequeñas zonas de contacto (lo único en naranja) -->
+      <rect x="92" y="296" width="36" height="9" rx="4.5" fill="#F37021"/>
+      <rect x="282" y="296" width="36" height="9" rx="4.5" fill="#F37021"/>
+    </g>
+
+    <!-- Los seis peligros del piso, cada uno centrado en x=0 sobre el suelo en y=0 -->
+    <g id="ilu-estado-via-arena">
+      <path d="M-54 0 C-28 -16 28 -20 54 0 Z" fill="#E2E8F0"/>
+      <path d="M-54 0 C-28 -16 28 -20 54 0 Z" fill="url(#ilu-estado-via-grano)"/>
+      <circle cx="62" cy="-2" r="2" fill="#94A3B8"/><circle cx="-61" cy="-2" r="2" fill="#94A3B8"/>
+    </g>
+    <g id="ilu-estado-via-gravilla">
+      <ellipse cx="-43" cy="-4" rx="9" ry="5" fill="#64748B"/>
+      <ellipse cx="-27" cy="-6" rx="7" ry="6" fill="#94A3B8"/>
+      <ellipse cx="-13" cy="-3" rx="10" ry="4" fill="#475569"/>
+      <ellipse cx="3" cy="-7" rx="8" ry="6" fill="#94A3B8"/>
+      <ellipse cx="17" cy="-4" rx="9" ry="5" fill="#64748B"/>
+      <ellipse cx="33" cy="-6" rx="7" ry="5" fill="#475569"/>
+      <ellipse cx="46" cy="-3" rx="8" ry="4" fill="#94A3B8"/>
+      <ellipse cx="-21" cy="-13" rx="6" ry="4" fill="#64748B"/>
+      <ellipse cx="11" cy="-14" rx="6" ry="4" fill="#475569"/>
+    </g>
+    <g id="ilu-estado-via-tierra">
+      <path d="M-56 0 C-44 -10 -32 -16 -18 -14 C-8 -22 8 -20 18 -12 C32 -14 48 -8 56 0 Z" fill="#64748B"/>
+      <circle cx="-40" cy="-8" r="5" fill="#475569"/><circle cx="32" cy="-7" r="4" fill="#475569"/>
+      <circle cx="-2" cy="-18" r="4" fill="#475569"/>
+      <circle cx="64" cy="-3" r="3" fill="#64748B"/><circle cx="-63" cy="-3" r="3" fill="#64748B"/>
+      <circle cx="72" cy="-2" r="2" fill="#64748B"/>
+    </g>
+    <g id="ilu-estado-via-aceite">
+      <path d="M-58 2 Q-50 -6 -20 -5 Q10 -8 40 -4 Q60 -3 56 4 Q30 10 -10 9 Q-52 9 -58 2 Z" fill="#1E293B"/>
+      <ellipse cx="-14" cy="0" rx="26" ry="2" fill="#64748B" opacity=".8"/>
+      <ellipse cx="68" cy="2" rx="6" ry="3" fill="#1E293B"/>
+      <ellipse cx="-68" cy="3" rx="4" ry="2" fill="#1E293B"/>
+    </g>
+    <g id="ilu-estado-via-pintura">
+      <rect x="-53" y="0" width="106" height="10" fill="#FFFFFF" stroke="#94A3B8" stroke-width="1.5"/>
+      <path d="M-40 5 L-12 5 M6 5 L38 5" stroke="#38E1FF" stroke-width="3" stroke-linecap="round"/>
+      <path d="M-30 -22 Q-24 -14 -30 -10 Q-36 -14 -30 -22 Z" fill="#38E1FF" stroke="#0F2B47" stroke-width=".8"/>
+      <path d="M4 -30 Q10 -22 4 -18 Q-2 -22 4 -30 Z" fill="#38E1FF" stroke="#0F2B47" stroke-width=".8"/>
+      <path d="M36 -20 Q42 -12 36 -8 Q30 -12 36 -20 Z" fill="#38E1FF" stroke="#0F2B47" stroke-width=".8"/>
+    </g>
+    <g id="ilu-estado-via-hueco">
+      <path d="M-51 0 L-43 12 Q-27 30 1 30 Q29 30 43 12 L51 0 Z" fill="#0B1B26"/>
+      <path d="M-62 0 L-57 -5 L-52 0 Z" fill="#64748B"/>
+      <path d="M54 0 L59 -4 L65 0 Z" fill="#64748B"/>
+      <path d="M-30 0 L-26 -3 L-22 0 Z" fill="#64748B"/>
+    </g>
+  </defs>
+
+  <rect width="600" height="820" rx="20" fill="url(#ilu-estado-via-fondo)"/>
+  <rect x="456" y="40" width="108" height="72" fill="url(#ilu-estado-via-puntos-navy)" opacity=".22"/>
+
+  <rect x="60" y="280" width="480" height="30" rx="6" fill="#CBD5E1"/>
+  <line x1="60" y1="280" x2="540" y2="280" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <use href="#ilu-estado-via-moto" transform="translate(82 -20)"/>
+  <g stroke="#94A3B8" stroke-width="2" stroke-dasharray="3 6" stroke-linecap="round">
+    <line x1="192" y1="294" x2="250" y2="320"/>
+    <line x1="382" y1="294" x2="350" y2="320"/>
+  </g>
+
+  <rect x="50" y="470" width="220" height="28" rx="6" fill="#CBD5E1"/>
+  <line x1="50" y1="470" x2="270" y2="470" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <use href="#ilu-estado-via-arena" transform="translate(160 470)"/>
+  <rect x="330" y="470" width="220" height="28" rx="6" fill="#CBD5E1"/>
+  <line x1="330" y1="470" x2="550" y2="470" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <use href="#ilu-estado-via-gravilla" transform="translate(440 470)"/>
+  <rect x="50" y="600" width="220" height="28" rx="6" fill="#CBD5E1"/>
+  <line x1="50" y1="600" x2="270" y2="600" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <use href="#ilu-estado-via-tierra" transform="translate(160 600)"/>
+  <rect x="330" y="600" width="220" height="28" rx="6" fill="#CBD5E1"/>
+  <line x1="330" y1="600" x2="550" y2="600" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <use href="#ilu-estado-via-aceite" transform="translate(440 600)"/>
+  <rect x="50" y="730" width="220" height="28" rx="6" fill="#CBD5E1"/>
+  <line x1="50" y1="730" x2="270" y2="730" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <use href="#ilu-estado-via-pintura" transform="translate(160 730)"/>
+  <rect x="330" y="730" width="220" height="28" rx="6" fill="#CBD5E1"/>
+  <line x1="330" y1="730" x2="550" y2="730" stroke="#94A3B8" stroke-width="3" stroke-linecap="round"/>
+  <use href="#ilu-estado-via-hueco" transform="translate(440 730)"/>
+
+  <g font-family="'Space Grotesk', Inter, 'Helvetica Neue', Arial, sans-serif" font-size="26" font-weight="600" fill="#0F2B47" text-anchor="middle">
+    <text x="300" y="350">dos pequeñas zonas de contacto</text>
+    <text x="160" y="534">arena</text>
+    <text x="440" y="534">gravilla</text>
+    <text x="160" y="660">tierra suelta</text>
+    <text x="440" y="660">aceite derramado</text>
+    <text x="160" y="790">pintura mojada</text>
+    <text x="440" y="794">huecos</text>
+  </g>
+</svg>

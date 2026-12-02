@@ -1,0 +1,186 @@
+<style>
+  /* DISEÑO (revisión del diagramador 2026-12-01): en teléfono la Tabla 1 no cabe con el relleno del
+     motor; menos relleno y la primera columna con guion visual («Reglamentarias»). El texto no cambia.
+     Mismo caso que fertilizantes/tema2: candidato a REQ WAY del motor */
+  @media (max-width: 600px){
+    .ova-tabla th, .ova-tabla td{ padding:12px; }
+    .ova-tabla td:first-child{ hyphens:auto; }
+  }
+  /* DISEÑO (revisión 2026-12-01): la Figura 3 es vertical (1122×1402); en escritorio se limita a
+     720 px de ancho, centrada, para que la tabla de documentos quepa en una ventana */
+  .wg-figura-vertical img{ max-width:720px; margin-inline:auto; display:block; }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">El motociclista en la vía: norma, conceptos y partes de la moto</h1>
+      </header>
+
+      <!-- Situación de partida · el texto es el cuadro (tabla 1×1) del Word bajo «Situación de partida:» -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">Una auxiliar de bodega compra su primera moto para llegar más rápido al trabajo. Al hacer la venta, el asesor le asegura dos cosas: que su licencia de carro le sirve perfectamente para manejar la moto y que no debe preocuparse por la revisión técnico-mecánica sino hasta dentro de cinco años. ¿Cuál de estas dos afirmaciones crees que es más peligrosa y por qué?</p>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.1 · tema1-1 ════ -->
+      <section class="ova-seccion" id="tema1-1" data-reveal>
+        <h2 class="ova-seccion__titulo">La siniestralidad en moto en Colombia y el rol del motociclista</h2>
+      </section>
+
+      <div class="ova-callout" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">En el año 2024 murieron en las vías del país más de 5.000 usuarios de moto, unas catorce personas por día, más de seis de cada diez de las 8.266 víctimas fatales del tránsito de ese año (Agencia Nacional de Seguridad Vial, citada por Publimetro, 2025). Entre enero y septiembre de 2025 murieron 3.951 motociclistas, un 8,28 % más que los 3.649 del mismo periodo de 2024 (Policía Nacional, citada por Asuntos Legales; El Tiempo).</p></div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">Quien conduce una moto es un actor vial, es decir, una persona que asume un rol para usar las vías, igual que el peatón, el pasajero, el ciclista o el conductor de un carro. Ese rol tiene dos caras:</p>
+
+      <!-- Figura 1 del diseñador (Imagen 1): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-01-dos-caras-del-motociclista.webp" alt="El motociclista se cuida a sí mismo y también responde por quienes están más expuestos que él en la vía, en especial los peatones y los ciclistas. Un motociclista entre una peatona y un ciclista." />
+      </figure>
+
+      <p data-reveal>En este curso se habla de siniestro vial en lugar de “accidente”:</p>
+
+      <!-- El DI: "Slider" (fuera del catálogo; va como Carrusel, arquitecto 2026-12-01).
+           DESVIACIÓN DEL DI: con dos ítems, grilla de dos por §3 Carrusel («NO si son 3 o menos, mejor grid»), como en livianos -->
+      <div class="ova-grid-2" data-reveal style="margin-top:16px;">
+        <div style="padding:28px; background:var(--bg-surface); border:1px solid var(--border-c); border-radius:var(--r-lg);">
+          <div style="width:44px; height:44px; border-radius:12px; background:var(--grad-brand); display:grid; place-items:center; color:#fff; margin-bottom:16px;"><iconify-icon icon="mdi:dice-multiple-outline" style="font-size:1.3rem;"></iconify-icon></div>
+          <h4 style="margin:0 0 10px;"><strong>Accidente</strong></h4>
+          <p style="margin:0; font-size:.95rem;">La palabra accidente sugiere algo fortuito.</p>
+        </div>
+        <div style="padding:28px; background:var(--bg-surface); border:1px solid var(--border-c); border-radius:var(--r-lg);">
+          <div style="width:44px; height:44px; border-radius:12px; background:var(--grad-brand); display:grid; place-items:center; color:#fff; margin-bottom:16px;"><iconify-icon icon="mdi:magnify-scan" style="font-size:1.3rem;"></iconify-icon></div>
+          <h4 style="margin:0 0 10px;"><strong>Siniestro</strong></h4>
+          <p style="margin:0; font-size:.95rem;">Siniestro reconoce que casi todos los eventos de tránsito tienen causas que se pueden identificar y, por lo tanto, prevenir.</p>
+        </div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">Para entender esas causas conviene distinguir dos palabras que se usan durante todo el curso:</p>
+
+      <!-- El DI: "Comparativo" · tabla 1×2 (las cabeceras van en negrilla en el Word) -->
+      <div class="ova-vs" data-reveal style="margin-top:16px; margin-bottom:16px;">
+        <div class="ova-vs__card">
+          <h3><strong>PELIGRO</strong></h3>
+          <p>Es la fuente de daño que existe por sí misma, haya o no alguien expuesto, como un hueco en la vía, el pavimento mojado o la falta de carrocería que proteja al conductor.</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <h3><strong>RIESGO</strong></h3>
+          <p>Es la combinación entre la probabilidad de que ese peligro termine en un siniestro y la gravedad de lo que puede pasar. El mismo hueco representa un riesgo bajo para quien lo ve a tiempo y pasa despacio, y un riesgo muy alto para quien llega rápido, de noche y distraído.</p>
+        </div>
+      </div>
+
+      <p data-reveal style="margin-top:16px;">Fuente: Decreto 1072 de 2015, art. 2.2.4.6.2, y GTC 45 (ICONTEC, 2012).</p>
+
+      <div class="ova-callout" style="margin-top:32px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">En el año 2024, 792 peatones y 110 ciclistas murieron atropellados por una moto en Colombia (Observatorio Nacional de Seguridad Vial, cifras preliminares con corte a diciembre de 2024, citadas por El Tiempo, 2025). Es una de las razones por las que este curso pone el respeto por el otro al mismo nivel que el autocuidado.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema1-2 ════ -->
+      <section class="ova-seccion" id="tema1-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Marco normativo, obligaciones de circulación y documentos</h2>
+      </section>
+
+      <p data-reveal>La Ley 769 de 2002, Código Nacional de Tránsito Terrestre, define la motocicleta como un vehículo automotor de dos ruedas en línea. Sus artículos 94 y 96, este último modificado por la Ley 2251 de 2022, fijan cómo debe circular:</p>
+
+      <!-- Figura 2 del diseñador (Imagen 2) -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-02-como-circular.webp" alt="Por la derecha de la vía, ocupando un carril, nunca por andenes ni por vías exclusivas de transporte público colectivo, ni por bicicarriles. Con las luces delanteras y traseras encendidas siempre que transite por vías de uso público, de día y de noche. Usando las direccionales para anunciar cada maniobra y los espejos retrovisores en todo momento, sin transportar objetos que reduzcan la visibilidad o pongan en peligro a los demás." />
+      </figure>
+
+      <p data-reveal>En el ámbito laboral, el artículo 12 de la Ley 1503 de 2011, modificado por el artículo 110 del Decreto Ley 2106 de 2019, obliga a implementar un Plan Estratégico de Seguridad Vial (PESV) a toda organización pública o privada con una flota superior a diez vehículos, automotores o no automotores, o que contrate o administre personal de conductores.</p>
+
+      <!-- El DI: "Acordeón" (dos ítems; manda el rótulo, como en livianos) -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Metodología</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La metodología para diseñarlo, implementarlo y verificarlo es la de la Resolución 20223040040595 de 2022 (conocida como Resolución 40595).</div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Verificación</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner">La verificación corresponde a la Superintendencia de Transporte o a los organismos de tránsito, según la organización, y la Agencia Nacional de Seguridad Vial (ANSV), creada por la Ley 1702 de 2013, coordina la política nacional de seguridad vial.</div></div>
+        </div>
+      </div>
+
+      <div class="ova-callout" style="margin-top:32px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Cuando una empresa asigna motos a sus trabajadores, o ellos se desplazan en moto como parte de su labor, ese riesgo entra en su PESV.</p></div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">Como referencia internacional, la norma ISO 39001 propone un modelo voluntario de sistema de gestión de la seguridad vial, que complementa, pero no reemplaza, el PESV que exige la ley.</p>
+      <p data-reveal>A continuación, se presentan los documentos que deben estar vigentes para circular, según los artículos 20, 42 y 52 de la Ley 769 de 2002, la Resolución 1500 de 2005 y la Ley 2294 de 2023:</p>
+
+      <!-- Figura 3 del diseñador (Imagen 3) -->
+      <figure class="ova-figura ova-figura--plana wg-figura-vertical" data-reveal>
+        <img src="assets/img/curso/figura-03-documentos-para-circular.webp" alt="Documentos para circular: documento, qué acredita y dato clave. Licencia de conducción: categorías A1 hasta 125 cc y A2 de más de 125 cc; la licencia de carro no habilita para conducir moto. Licencia de tránsito: debe coincidir con la placa y los datos del vehículo. SOAT: 13,9 millones de motos registradas, solo 5,7 millones con SOAT; cerca de 6 de cada 10 sin cobertura (Semana, 2026). Revisión técnico-mecánica: primera revisión a los dos años desde la matrícula y luego cada año (art. 52 de la Ley 769 de 2002, modificado por el art. 179 de la Ley 2294 de 2023)." />
+      </figure>
+
+      <!-- Cierre del caso de la situación de partida: el mismo panel, sin rótulo (el Word no lo trae) -->
+      <div data-reveal style="margin-top:32px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg);">
+        <p style="margin:0; line-height:1.6;">Con esta información puedes resolver el caso de la auxiliar de bodega. Su licencia de carro no la habilita para conducir moto, y en las motos la primera revisión técnico-mecánica se hace a los dos años de la matrícula, no a los cinco, y después cada año.</p>
+      </div>
+
+      <!-- DISEÑO: «Importante» y «Buena práctica» lado a lado, en el orden del Word, para no apilar tres
+           recuadros (arquitecto 2026-12-01) -->
+      <div class="ova-grid-2" data-reveal style="margin-top:24px; align-items:stretch;">
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Conducir sin SOAT o con la revisión técnico-mecánica vencida genera comparendo e inmovilización de la moto, aunque la licencia esté al día. Los cuatro documentos de la infografía deben estar al día al mismo tiempo.</p></div>
+        </div>
+        <div class="ova-callout ova-callout--success" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">Anotar en el celular, con una alarma, las fechas de vencimiento del SOAT y de la revisión técnico-mecánica, para renovarlos antes de que venzan.</p></div>
+        </div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.3 · tema1-3 ════ -->
+      <section class="ova-seccion" id="tema1-3" data-reveal>
+        <h2 class="ova-seccion__titulo">Señales, intersecciones y adelantamiento</h2>
+      </section>
+
+      <p data-reveal>Las señales se reconocen por su forma y su color, como resume la Tabla 1. En una intersección sin señales tiene prelación el vehículo que viene por la derecha, y si dos vehículos llegan en sentido opuesto y uno va a girar a la izquierda, tiene prelación el que sigue derecho; en una glorieta, la tiene el que ya circula dentro de ella (Ley 769 de 2002, art. 70). La moto adelanta siempre por la izquierda, nunca por la derecha ni entre vehículos (art. 94), y no adelanta con línea continua, en curvas, pendientes, intersecciones, cruces con vías férreas o cerca de pasos peatonales (art. 73).</p>
+
+      <!-- Tabla 1 del Word: rótulo en negrilla y título literal; la fuente va literal debajo (sin «Fuente:», ERRORES-ORIGEN A10) -->
+      <p data-reveal style="margin-top:32px; margin-bottom:12px;"><strong>Tabla 1</strong><br>Tipos de señales de tránsito: forma, color y función</p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Tipo</th><th>Forma y color</th><th>Función</th></tr></thead><tbody>
+        <tr><td><strong>Reglamentarias</strong></td><td>Circulares, de fondo blanco y orla roja. El PARE es un octágono rojo y el CEDA EL PASO, un triángulo con el vértice hacia abajo.</td><td>Indican prioridades, prohibiciones y obligaciones. Incumplirlas es una infracción.</td></tr>
+        <tr><td><strong>Preventivas</strong></td><td>Rombo de fondo amarillo y símbolo negro.</td><td>Advierten un peligro antes de llegar a él, como una curva cerrada o un resalto.</td></tr>
+        <tr><td><strong>Informativas</strong></td><td>Fondo azul, verde, blanco o café, según su función.</td><td>Orientan sobre rutas, destinos y servicios.</td></tr>
+        <tr><td><strong>De obra</strong></td><td>Color naranja.</td><td>Modifican temporalmente las condiciones normales de la vía.</td></tr>
+      </tbody></table></div>
+      <p data-reveal style="margin-top:12px;">Manual de Señalización Vial de Colombia (Resolución 20243040045005 de 2024).</p>
+
+      <p data-reveal style="margin-top:32px;">Mira el siguiente video, que muestra cómo se aplican estas reglas en situaciones reales de la vía.</p>
+
+      <!-- Video 2 (el DI: «(Vincular video 2)»): enlace de YouTube del Word, verificado (ERRORES-ORIGEN-2026-12-01 §3) -->
+      <div class="ova-video" data-reveal style="margin:24px 0 0;">
+        <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
+          <iframe src="https://www.youtube.com/embed/tlEslkesnGQ" title="Video 2 · Señales, intersecciones y adelantamiento seguro" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+        </div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.4 · tema1-4 ════ -->
+      <section class="ova-seccion" id="tema1-4" data-reveal>
+        <h2 class="ova-seccion__titulo">Partes de la motocicleta y sus mandos</h2>
+      </section>
+
+      <p data-reveal>En el manubrio, la mano derecha maneja el acelerador y la palanca del freno delantero, y la mano izquierda, la palanca del clutch y los interruptores de luces, direccionales y pito. En los pies, el pedal derecho acciona el freno trasero y el pedal izquierdo cambia la marcha. En el manubrio está también el interruptor de apagado, que corta el motor en una emergencia.</p>
+      <p data-reveal>A continuación, se presenta una imagen de las principales partes de la motocicleta y sus mandos.</p>
+
+      <!-- Figura 4 del diseñador (Imagen 4) -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-04-partes-y-mandos.webp" alt="Partes de la motocicleta y sus mandos. Manubrio. Lado izquierdo: palanca del clutch; interruptores de luces, direccionales y pito. Lado derecho: palanca del freno delantero, interruptor de apagado, botón de arranque y acelerador, que regula la velocidad al girar el puño. Eje de la horquilla de dirección. Chasis: el chasis es la estructura principal de la moto: une la dirección, adelante, con el basculante, atrás. Basculante: el basculante sostiene la rueda trasera." />
+      </figure>
+
+      <p data-reveal>Estas son otras partes de la moto, entre ellas los mandos que se accionan con los pies:</p>
+
+      <!-- Figura 5 del diseñador (Imagen 5). Alerta A2 abierta (los dos pedales apuntan al mismo lado visible) -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-05-otras-partes-y-pedales.webp" alt="Otras partes de la moto. Depósito de combustible: guarda el combustible y, en algunos modelos, el aceite. Escape: expulsa los gases de la combustión. Pedal derecho: freno trasero. Transmisión: lleva el giro del motor a la rueda trasera por cadena, correa o cardán. Motor: culata, cilindros, pistones, bielas, cigüeñal, bujías y válvulas. Pedal izquierdo: cambios." />
+      </figure>
+
+      <p data-reveal>Las ruedas son la única parte de la moto que toca el asfalto:</p>
+
+      <!-- Figura 6 del diseñador (Imagen 6). DETENIDA: ERRORES-ORIGEN-2026-12-01 · F3. Cuando llegue corregida: ova-figura--plana, figura-06-ruedas.webp -->
+      <div data-ova-hueco="Figura 6 (ruedas): detenida por ERRORES-ORIGEN F3 (falta la puntuación antes de «por eso»); vuelve del diseñador con el mismo número" data-reveal></div>

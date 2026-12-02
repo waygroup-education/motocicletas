@@ -1,0 +1,152 @@
+<style>
+  /* DISEÑO (como tema3 y livianos tema2): las figuras dentro del acordeón al mismo ancho, con tope
+     de 640 px */
+  .ova-acordeon__body-inner > .ova-figura--plana img { width: 100%; max-width: 640px; }
+  /* DISEÑO (revisión 2026-12-01): la tarjeta del stepper sin título; el párrafo sin margen inferior para
+     que el aire quede parejo arriba y abajo (de fondo: REQ WAY del motor) */
+  .ova-step__card > p { margin: 0; }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Conducción defensiva y actuación ante emergencias</h1>
+      </header>
+
+      <!-- Situación de partida · el texto es el cuadro (tabla 1×1) del Word bajo «Situación de partida:» -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">En una bajada, a 60 km/h, la llanta trasera de un motociclista se desinfla de golpe y la moto empieza a culebrear. Su primer impulso es pisar a fondo el freno trasero. ¿Qué crees que pasaría si lo hace?</p>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.1 · tema4-1 ════ -->
+      <section class="ova-seccion" id="tema4-1" data-reveal>
+        <h2 class="ova-seccion__titulo">Conducción defensiva en el tránsito y distancia de seguridad</h2>
+      </section>
+
+      <p data-reveal>Conducir a la defensiva es anticipar los errores de los demás y dejarse margen para reaccionar a tiempo. Para el motociclista, ese margen depende sobre todo de ser visto y de tener espacio para maniobrar.</p>
+
+      <!-- El DI: "Acordeón" (cuatro ítems). Figuras 10 a 13 del diseñador dentro de su ítem, antes del
+           párrafo, en el orden del Word. Figura 10: alerta A3 abierta («niebla»/«neblina», «Más de 80») -->
+      <div class="ova-acordeon" data-reveal style="margin-top:16px;">
+        <div class="ova-acordeon__item is-open">
+          <button class="ova-acordeon__head"><span><span class="num">01</span> <strong>Distancia con el vehículo de adelante</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner"><figure class="ova-figura ova-figura--plana">
+  <img src="assets/img/curso/figura-10-distancia-de-seguimiento.webp" alt="Distancia mínima con el vehículo de adelante según la velocidad: hasta 30 km/h, 10 m; de 30 a 60 km/h, 20 m; de 60 a 80 km/h, 25 m; más de 80 km/h, 30 m. Regla práctica: 3 segundos, medidos desde el manubrio. Con lluvia, niebla o de noche: 6 segundos." />
+</figure><p style="margin:0;">La primera forma de dejar margen es la distancia con el vehículo de adelante. El artículo 108 de la Ley 769 de 2002 fija la separación mínima con el vehículo que va adelante en el mismo carril: 10 metros hasta 30 km/h, 20 metros entre 30 y 60 km/h, 25 metros entre 60 y 80 km/h, y 30 metros desde 80 km/h. Esas distancias aumentan cuando el piso está húmedo o la visibilidad es baja. Esa separación es la distancia de seguimiento, y en la vía es más fácil medirla en tiempo: cuenta desde que el vehículo de adelante pasa un poste hasta que lo pasas tú. Como regla práctica, se recomienda dejar al menos 3 segundos, y el doble con lluvia, neblina o de noche. A 50 km/h, 3 segundos equivalen a unos 40 metros, el doble del mínimo legal.</p></div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">02</span> <strong>Vehículos grandes</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner"><figure class="ova-figura ova-figura--plana">
+  <img src="assets/img/curso/figura-11-puntos-ciegos-vehiculos-grandes.webp" alt="Un camión con sus puntos ciegos marcados detrás, a los lados y delante de la cabina, con una moto en cada uno. En el espejo, si el motociclista ve la cara del conductor (correcto), el conductor lo ve; si no la ve (incorrecto), tampoco lo ven a él." />
+</figure><p style="margin:0;">Los vehículos grandes, como camiones y buses, tienen puntos ciegos, zonas alrededor donde el conductor no alcanza a ver una moto, aun con los espejos: a los lados, justo detrás y delante de la cabina. Quedarse en esas zonas es exponerse a que el vehículo cambie de carril o gire sin saber que la moto está ahí. Una referencia práctica es que, si el motociclista no ve la cara del conductor en el espejo, el conductor tampoco lo ve a él.</p></div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">03</span> <strong>Carros estacionados</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner"><figure class="ova-figura ova-figura--plana">
+  <img src="assets/img/curso/figura-12-carros-estacionados.webp" alt="Motociclista que pasa junto a una fila de carros estacionados dejando distancia lateral; tres sorpresas: un peatón que sale entre dos carros, una puerta que se abre y un carro que arranca." />
+</figure><p style="margin:0;">Los carros estacionados son otra fuente de sorpresas: una puerta que se abre, un peatón que sale entre dos vehículos o un carro que arranca sin mirar. Al pasar junto a ellos se reduce la velocidad y se deja la mayor distancia lateral que permita el carril.</p></div></div>
+        </div>
+        <div class="ova-acordeon__item">
+          <button class="ova-acordeon__head"><span><span class="num">04</span> <strong>Intersecciones</strong></span><iconify-icon class="ova-acordeon__chev" icon="mdi:chevron-down"></iconify-icon></button>
+          <div class="ova-acordeon__body"><div class="ova-acordeon__body-inner"><figure class="ova-figura ova-figura--plana">
+  <img src="assets/img/curso/figura-13-intersecciones.webp" alt="El motociclista llega a una intersección; un carro gira y otro cruza sin verlo, y un peatón atraviesa. Detalle: los dedos sobre la palanca del freno, listos para usarlo." />
+</figure><p style="margin:0;">En las intersecciones, el riesgo más frecuente es un vehículo que gira o cruza sin ver la moto. Al acercarse, el motociclista reduce la velocidad y lleva los dedos sobre la palanca del freno, listo para usarlo, en lugar de confiar en que el otro conductor lo vio.</p></div></div>
+        </div>
+      </div>
+
+      <div class="ova-callout ova-callout--success" style="margin-top:24px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">Conservar siempre una vía de escape: espacio adelante y a los lados para poder esquivar si un vehículo frena, gira o abre una puerta de improviso.</p></div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema4-2 ════ -->
+      <section class="ova-seccion" id="tema4-2" data-reveal>
+        <h2 class="ova-seccion__titulo">Fallas en ruta: pinchazo, reventón y aceleración inesperada</h2>
+      </section>
+
+      <!-- Subtítulo de cuerpo: párrafo en negrilla del Word (en rojo por error, ERRORES-ORIGEN A7: no es rótulo) -->
+      <h3 data-reveal style="margin:0 0 16px;"><strong>Pinchazo o reventón</strong></h3>
+      <p data-reveal>Cuando una llanta se pincha o revienta en marcha, la moto empieza a vibrar o a culebrear y pierde estabilidad:</p>
+
+      <!-- El DI: "Stepper" · tres pasos; el número del Word lo pinta la pieza (01–03). Sin título por paso
+           ni ova-step__tag: el Word solo trae el párrafo -->
+      <div class="ova-stepper" data-reveal style="margin-top:16px;">
+        <div class="ova-step">
+          <div class="ova-step__num"><span>01</span></div>
+          <div class="ova-step__card"><p>Lo primero es sujetar el manubrio con firmeza y mantener la moto recta.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>02</span></div>
+          <div class="ova-step__card"><p>Después se suelta el acelerador poco a poco, sin frenar en seco, y se evita sobre todo el freno de la llanta afectada, porque frenar con una llanta sin aire puede hacer que se salga del rin o que la moto se vaya al piso.</p></div>
+        </div>
+        <div class="ova-step">
+          <div class="ova-step__num"><span>03</span></div>
+          <div class="ova-step__card"><p>Se frena con suavidad usando la otra rueda y, cuando la velocidad lo permite, se activan las direccionales y se orilla la moto. Con la moto detenida fuera de la calzada, no sigas rodando con la llanta desinflada: pide asistencia o empuja la moto por el borde, lejos del tráfico, hasta un lugar donde puedan repararla.</p></div>
+        </div>
+      </div>
+
+      <!-- Cierre del caso de la situación de partida: el mismo panel, sin rótulo (el Word no lo trae) -->
+      <div data-reveal style="margin-top:32px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg);">
+        <p style="margin:0; line-height:1.6;">Volvamos al motociclista de la bajada: pisar a fondo el freno trasero, el de la llanta desinflada, podía sacar la llanta del rin y tumbar la moto. Lo correcto era sujetar firme el manubrio, soltar el acelerador poco a poco y frenar con suavidad con la rueda delantera.</p>
+      </div>
+
+      <!-- Subtítulo de cuerpo: párrafo en negrilla del Word -->
+      <h3 data-reveal style="margin:48px 0 16px;"><strong>Aceleración inesperada</strong></h3>
+      <p data-reveal>Si la moto gana velocidad en una bajada, cierra el acelerador, pasa a una marcha más baja para aprovechar el freno del motor y frena de forma progresiva con los dos frenos. Si el acelerador se queda pegado y no regresa:</p>
+
+      <!-- Figura 14 del diseñador (Imagen 14): los pasos solo están en la figura. Alerta A1 abierta
+           (el paso 1 «Hala el clutch» parece mostrar la palanca del freno) -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-14-acelerador-pegado.webp" alt="Si el acelerador se queda pegado: 1. Hala el clutch. 2. Apaga el motor con el interruptor. 3. Frena de forma progresiva con los dos frenos (freno delantero y freno trasero). 4. Orilla la moto y no la enciendas hasta que la revisen." />
+      </figure>
+
+      <!-- ════ Sección {{NUM}}.3 · tema4-3 ════ -->
+      <section class="ova-seccion" id="tema4-3" data-reveal>
+        <h2 class="ova-seccion__titulo">Qué hacer si ocurre un siniestro vial</h2>
+      </section>
+
+      <p data-reveal>Después de un siniestro vial se sigue la secuencia proteger, avisar y socorrer (PAS).</p>
+
+      <!-- El DI: "Carrusel" (tres tarjetas, en el orden del Word; manda el rótulo). DISEÑO: dos por vista
+           en escritorio, como en tema2 -->
+      <div class="ova-carrusel ova-carrusel--tarjetas" data-reveal data-ova-visibles="2" style="margin-top:16px;">
+        <div class="ova-carrusel__track-wrap"><div class="ova-carrusel__track">
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:sign-caution"></iconify-icon><h4><strong>Proteger</strong></h4><p>Proteger es señalizar el lugar y ponerse a salvo fuera de la calzada.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:phone-alert-outline"></iconify-icon><h4><strong>Avisar</strong></h4><p>Avisar es llamar a la línea de emergencias 123 o a la #767 de la Policía de Tránsito.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:medical-bag"></iconify-icon><h4><strong>Socorrer</strong></h4><p>Socorrer es atender a los lesionados sin moverlos, salvo que corran un peligro inmediato. A un motociclista lesionado no se le quita el casco ni se le mueven la cabeza o el cuello, porque cualquier movimiento puede agravar una lesión; se le habla, se le abriga y se espera al personal de emergencias.</p></div>
+        </div></div>
+        <div class="ova-carrusel__nav"><div class="ova-carrusel__dots"></div><div class="ova-carrusel__arrows"><button class="ova-carrusel__arrow" data-ova-carrusel-prev><iconify-icon icon="mdi:arrow-left"></iconify-icon></button><button class="ova-carrusel__arrow" data-ova-carrusel-next><iconify-icon icon="mdi:arrow-right"></iconify-icon></button></div></div>
+      </div>
+
+      <!-- DISEÑO (revisión 2026-12-01, arquitecto): el párrafo del IPAT del Word, partido por frases en dos
+           escenarios opuestos, como comparativo; texto literal y en su orden, sin rótulos por tarjeta -->
+      <div class="ova-vs" data-reveal style="margin-top:32px;">
+        <div class="ova-vs__card">
+          <p>Si hay personas lesionadas o fallecidas, la autoridad de tránsito levanta el Informe Policial de Accidente de Tránsito (IPAT).</p>
+        </div>
+        <div class="ova-vs__divider">VS</div>
+        <div class="ova-vs__card ova-vs__card--alt">
+          <p>Si el choque deja solo daños materiales, el artículo 143 del Código, modificado por el artículo 16 de la Ley 2251 de 2022, indica que los conductores recaudan las pruebas (fotos, videos y datos del otro conductor, de los vehículos y de las pólizas), retiran de inmediato los vehículos de la vía y, si no llegan a un acuerdo, acuden a un centro de conciliación. En ese caso no se necesita el IPAT.</p>
+        </div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">Si el siniestro ocurre por causa o con ocasión del trabajo, es un accidente de trabajo.</p>
+
+      <div class="ova-callout" style="margin-top:24px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:lightbulb-on-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Ten en cuenta</span><p style="margin:8px 0 0;">El artículo 3 de la Ley 1562 de 2012 incluye el que ocurre durante la ejecución de órdenes del empleador, aun fuera del lugar y del horario de trabajo, y el que ocurre en el traslado entre la residencia y el trabajo cuando el transporte lo suministra el empleador.</p></div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">Cuando el siniestro es un accidente de trabajo, avísale de inmediato a tu jefe. La empresa debe reportarlo a la ARL y a la EPS dentro de los dos días hábiles siguientes (Resolución 156 de 2005, art. 3; Decreto 1295 de 1994, art. 62), y el equipo investigador tiene 15 días para analizar las causas y definir medidas para que no se repita (Resolución 1401 de 2007, art. 4).</p>
+      <p data-reveal>La investigación la hace un equipo conformado por el jefe inmediato, un representante del COPASST (Comité Paritario de Seguridad y Salud en el Trabajo) o el vigía de SST y el responsable del SG-SST (Sistema de Gestión de la Seguridad y Salud en el Trabajo), según la Resolución 1401 de 2007. Si el accidente es grave o mortal, participa además un profesional con licencia en Seguridad y Salud en el Trabajo (art. 7).</p>
+
+      <!-- DISEÑO: «Dato curioso» e «Importante» lado a lado, en el orden del Word (como en tema1 y tema2) -->
+      <div class="ova-grid-2" data-reveal style="margin-top:24px; align-items:stretch;">
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">Además de las víctimas fatales, en el año 2024 se registraron 27.924 lesionados en las vías del país, y más de seis de cada diez eran usuarios de moto (Agencia Nacional de Seguridad Vial, citada por el Concejo de Bogotá, 2025).</p></div>
+        </div>
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Un siniestro en una labor de trabajo se reporta al jefe, aunque nadie resulte herido; en ese caso se registra como incidente y también se investiga (Resolución 1401 de 2007).</p></div>
+        </div>
+      </div>

@@ -1,0 +1,141 @@
+<style>
+  /* DISEÑO (revisión del diagramador 2026-12-01, como en tema1): en teléfono la Tabla 2 no cabe con
+     el relleno del motor; menos relleno y la primera columna con guion visual. El texto no cambia.
+     Candidato a REQ WAY del motor */
+  @media (max-width: 600px){
+    .ova-tabla th, .ova-tabla td{ padding:12px; }
+    .ova-tabla td:first-child{ hyphens:auto; }
+  }
+  /* DISEÑO (revisión 2026-12-01): los códigos «UNE-EN …» no se parten en el guion */
+  .wg-nowrap{ white-space:nowrap; }
+</style>
+      <header class="ova-screen__head" data-reveal>
+        <div class="ova-screen__eyebrow">Tema {{NUM}}</div>
+        <h1 class="ova-screen__title">Antes de arrancar: inspección preoperacional y elementos de protección personal</h1>
+      </header>
+
+      <!-- Situación de partida · el texto es el cuadro (tabla 1×1) del Word bajo «Situación de partida:» -->
+      <div data-reveal style="margin-bottom:40px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg); position:relative; overflow:hidden;">
+        <h3 style="font-family:var(--font-mono); font-size:.78rem; letter-spacing:.18em; text-transform:uppercase; color:var(--c-acento); margin:0 0 16px; display:flex; align-items:center; gap:10px;"><iconify-icon icon="mdi:comment-question-outline" style="font-size:1.1rem;"></iconify-icon> Situación de partida</h3>
+        <p style="margin:0; line-height:1.6;">Un mensajero sale con afán y deja la revisión de la moto “para la tarde”. A los pocos kilómetros, al frenar ante un semáforo en rojo, la palanca del freno delantero llega casi hasta el puño y la moto apenas reduce la velocidad. ¿En qué punto de la inspección preoperacional habría aparecido esa falla? ¿Cuántos minutos le habría costado revisarla?</p>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.1 · tema2-1 ════ -->
+      <section class="ova-seccion" id="tema2-1" data-reveal>
+        <h2 class="ova-seccion__titulo">La inspección preoperacional de la motocicleta</h2>
+      </section>
+
+      <p data-reveal>La inspección preoperacional es la revisión que se hace antes de cada uso para confirmar que la moto se encuentra en condiciones de circular. Toma pocos minutos y sigue siempre el mismo orden, para que ningún elemento quede por fuera.</p>
+      <p data-reveal>En la siguiente tabla se resume qué se revisa en cada elemento y qué señal indica que la moto no debe salir.</p>
+
+      <!-- Tabla 2 del Word: rótulo en negrilla y título literal; la primera columna va en negrilla en el Word -->
+      <p data-reveal style="margin-top:32px; margin-bottom:12px;"><strong>Tabla 2</strong><br>Elemento, qué revisar y señal para no salir</p>
+      <div class="ova-tabla" data-reveal style="margin-top:0; overflow-x:auto;"><table><thead><tr><th>Elemento</th><th>Qué revisar</th><th>Señal para no salir</th></tr></thead><tbody>
+        <tr><td><strong>Llantas</strong></td><td>Presión, labrado, cortes o deformaciones.</td><td>Llanta baja, con un corte visible o con un labrado inferior a 1 mm, el mínimo para motos.</td></tr>
+        <tr><td><strong>Frenos</strong></td><td>Recorrido y respuesta de cada freno por separado.</td><td>Palanca o pedal que llega al tope sin frenar.</td></tr>
+        <tr><td><strong>Luces y direccionales</strong></td><td>Luz delantera, trasera, de freno y direccionales.</td><td>Cualquier luz que no encienda.</td></tr>
+        <tr><td><strong>Pito</strong></td><td>Que suene con claridad.</td><td>Pito que no suena.</td></tr>
+        <tr><td><strong>Espejos</strong></td><td>Que estén firmes y bien orientados.</td><td>Espejo roto, flojo o ausente.</td></tr>
+        <tr><td><strong>Clutch y acelerador</strong></td><td>Movimiento suave y retorno a su posición.</td><td>Acelerador que se queda pegado.</td></tr>
+        <tr><td><strong>Transmisión</strong></td><td>Tensión y lubricación de la cadena o estado de la correa.</td><td>Cadena muy floja, seca o con eslabones dañados.</td></tr>
+        <tr><td><strong>Niveles de fluidos</strong></td><td>Aceite, combustible y, si aplica, refrigerante y líquido de frenos.</td><td>Fugas o niveles por debajo del mínimo.</td></tr>
+        <tr><td><strong>Dirección y suspensión</strong></td><td>Que el manubrio gire libre, sin juego, y que las barras no tengan fugas.</td><td>Manubrio duro o con juego, o barras con aceite.</td></tr>
+        <tr><td><strong>Casco, protección y documentos</strong></td><td>Casco certificado y sin golpes, prenda reflectiva y documentos vigentes.</td><td>Casco golpeado o documentos vencidos.</td></tr>
+      </tbody></table></div>
+      <p data-reveal style="margin-top:12px;">Fuente: elaboración propia. El labrado mínimo de 1 mm corresponde al criterio de la revisión técnico-mecánica para motocicletas (NTC 5375).</p>
+
+      <p data-reveal style="margin-top:32px;">En la inmersión harás esta misma revisión antes de iniciar el recorrido: seleccionas cada componente de la moto en el entorno virtual, confirmas su estado y decides si la moto está apta. Solo con esa decisión positiva arrancas.</p>
+
+      <!-- DISEÑO: «Ten en cuenta» e «Importante» lado a lado, en el orden del Word, para no apilar tres
+           recuadros con el cierre del caso (como en tema1, arquitecto 2026-12-01) -->
+      <div class="ova-grid-2" data-reveal style="margin-top:24px; align-items:stretch;">
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:lightbulb-on-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Ten en cuenta</span><p style="margin:8px 0 0;">Los frenos merecen una precisión: el delantero y el trasero se revisan por separado, porque si se accionan juntos, uno en buen estado puede ocultar la falla del otro.</p></div>
+        </div>
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Cada semana conviene una revisión más detallada de las ruedas, los cables, los sujetadores y los niveles de líquidos. Si cualquier punto de la inspección presenta una falla que comprometa la seguridad, la moto no sale hasta que se corrija.</p></div>
+        </div>
+      </div>
+
+      <!-- Cierre del caso de la situación de partida: el mismo panel, sin rótulo (el Word no lo trae) -->
+      <div data-reveal style="margin-top:32px; padding:32px; background:linear-gradient(135deg, color-mix(in srgb, var(--c-acento) 10%, var(--bg-surface)) 0%, var(--bg-surface) 60%); border:1px solid color-mix(in srgb, var(--c-acento) 30%, var(--border-c)); border-radius:var(--r-lg);">
+        <p style="margin:0; line-height:1.6;">¿Recuerdas al mensajero que dejó la revisión “para la tarde”? La palanca que llegaba casi hasta el puño es la señal de la Tabla 2 para no salir. Revisar cada freno por separado le habría tomado menos de un minuto.</p>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.2 · tema2-2 ════ -->
+      <section class="ova-seccion" id="tema2-2" data-reveal>
+        <h2 class="ova-seccion__titulo">El casco: obligación, certificación y uso correcto</h2>
+      </section>
+
+      <p data-reveal>El artículo 94 del Código obliga al conductor y al acompañante a usar casco; circular sin él da lugar a la inmovilización de la moto. El casco que se vende en Colombia debe cumplir la Resolución 1080 de 2019, modificada en 2023: en la etiqueta aparece el Reglamento ONU 22 (22.05 o 22.06) o la norma DOT (FMVSS 218). La Resolución 20203040023385 de 2020 exige llevar la cabeza completamente dentro, la correa abrochada bajo la mandíbula y ningún objeto entre la cabeza y el casco, salvo un manos libres. El casco se reemplaza después de cualquier golpe fuerte y al terminar la vida útil que indica el fabricante.</p>
+      <p data-reveal>En el siguiente video verás cómo elegir un casco certificado y cómo ponértelo y ajustarlo correctamente.</p>
+
+      <!-- Video 3 (el DI: «(Vincular video 3)»): enlace de YouTube del Word, verificado (ERRORES-ORIGEN-2026-12-01 §3) -->
+      <div class="ova-video" data-reveal style="margin:24px 0 0;">
+        <div class="ova-video__frame" style="position:relative; padding-top:56.25%; border-radius:var(--r-lg); overflow:hidden; background:#000;">
+          <iframe src="https://www.youtube.com/embed/rxiKTSBbpgI" title="Video 3 · Uso correcto del casco" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen style="position:absolute; inset:0; width:100%; height:100%;"></iframe>
+        </div>
+      </div>
+
+      <!-- DISEÑO: «Dato curioso» e «Importante» lado a lado, en el orden del Word (como en tema1) -->
+      <div class="ova-grid-2" data-reveal style="margin-top:32px; align-items:stretch;">
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:head-question-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Dato curioso</span><p style="margin:8px 0 0;">Usar casco puede reducir hasta en 72 % el riesgo de una lesión grave en la cabeza y hasta en 39 % el riesgo de muerte en un siniestro (Organización Mundial de la Salud, 2006). Un casco certificado garantiza que su protección se comprobó en laboratorio, y solo funciona con la correa abrochada, porque un casco suelto puede salir despedido con el primer golpe.</p></div>
+        </div>
+        <div class="ova-callout" style="margin:0;">
+          <div class="ova-callout__ico"><iconify-icon icon="mdi:information-outline"></iconify-icon></div>
+          <div><span class="ova-callout__tag">Importante</span><p style="margin:8px 0 0;">Un casco usado o prestado del que no se conoce su historia puede haber recibido un golpe que no se ve por fuera. Por eso no se compra ni se usa un casco del que no se sepa si ya sufrió un impacto.</p></div>
+        </div>
+      </div>
+
+      <!-- ════ Sección {{NUM}}.3 · tema2-3 ════ -->
+      <section class="ova-seccion" id="tema2-3" data-reveal>
+        <h2 class="ova-seccion__titulo">Guantes, chaqueta, pantalón, botas, protectores y prenda reflectiva</h2>
+      </section>
+
+      <p data-reveal>Después del casco, el resto del cuerpo necesita protección contra el impacto y contra la abrasión del pavimento, que en una caída actúa como una lija.</p>
+      <p data-reveal>En Colombia, la ley exige al motociclista el casco certificado y la prenda reflectiva. El resto de la protección no tiene un reglamento técnico nacional; por eso, al comprarla, sirve como referencia que la etiqueta indique el cumplimiento de las normas europeas <span class="wg-nowrap">UNE-EN</span> que se mencionan a continuación.</p>
+
+      <!-- El DI: "Slider" (fuera del catálogo; va como Carrusel, arquitecto 2026-12-01): cuatro tarjetas en el
+           orden del Word. DISEÑO: dos por vista en escritorio, como en livianos -->
+      <!-- DISEÑO (revisión 2026-12-01): «Botas» con ph:boot; en mdi no hay bota (arquitecto) -->
+      <div class="ova-carrusel ova-carrusel--tarjetas" data-reveal data-ova-visibles="2" style="margin-top:16px;">
+        <div class="ova-carrusel__track-wrap"><div class="ova-carrusel__track">
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:hand-back-left-outline"></iconify-icon><h4><strong>Guantes</strong></h4><p>Los guantes deben ser de cuero o de un material resistente, con protección en nudillos y dedos; la norma de referencia es la <span class="wg-nowrap">UNE-EN 13594</span>.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:tshirt-crew-outline"></iconify-icon><h4><strong>Chaqueta y pantalón</strong></h4><p>La chaqueta y el pantalón protegen las zonas sensibles; la <span class="wg-nowrap">UNE-EN 17092</span> los clasifica de la clase C a la AAA, de acuerdo con su resistencia a la abrasión y al impacto.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="ph:boot"></iconify-icon><h4><strong>Botas</strong></h4><p>Las botas, de caña alta, media o baja, deben resistir impactos y abrasión, conforme a la <span class="wg-nowrap">UNE-EN 13634</span>.</p></div>
+          <div class="ova-carrusel__slide"><iconify-icon icon="mdi:shield-check-outline"></iconify-icon><h4><strong>Protectores</strong></h4><p>Los protectores de codos, hombros, rodillas y cadera se certifican con la <span class="wg-nowrap">UNE-EN 1621-1</span>, y los de espalda con la <span class="wg-nowrap">UNE-EN 1621-2</span>. Ambas definen dos niveles de protección; el nivel 2 es el más alto.</p></div>
+        </div></div>
+        <div class="ova-carrusel__nav"><div class="ova-carrusel__dots"></div><div class="ova-carrusel__arrows"><button class="ova-carrusel__arrow" data-ova-carrusel-prev><iconify-icon icon="mdi:arrow-left"></iconify-icon></button><button class="ova-carrusel__arrow" data-ova-carrusel-next><iconify-icon icon="mdi:arrow-right"></iconify-icon></button></div></div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">Que los demás te vean también te protege. Por eso, la ley exige la prenda reflectiva en estos casos:</p>
+
+      <!-- Figura 7 del diseñador (Imagen 7): donde el Word la incrusta -->
+      <figure class="ova-figura ova-figura--plana" data-reveal>
+        <img src="assets/img/curso/figura-07-prenda-reflectiva.webp" alt="El artículo 94 del Código exige al conductor y al acompañante chaleco o chaqueta reflectiva entre las 18:00 y las 6:00 del día siguiente, y siempre que la visibilidad sea escasa. Un conductor y su acompañante en moto, con chaqueta y chaleco reflectivos, de noche y con niebla." />
+      </figure>
+
+      <p data-reveal>Los colores vistosos ayudan a que los demás conductores detecten la moto también de día. Todos estos elementos se ponen antes de arrancar, también para un trayecto corto.</p>
+
+      <!-- ════ Sección {{NUM}}.4 · tema2-4 ════ -->
+      <section class="ova-seccion" id="tema2-4" data-reveal>
+        <h2 class="ova-seccion__titulo">El acompañante</h2>
+      </section>
+
+      <p data-reveal>El artículo 96 del Código Nacional de Tránsito permite llevar un solo acompañante, que usa casco y prenda reflectiva en las mismas condiciones que el conductor. Con un acompañante, la moto pesa más, necesita más distancia para frenar y se comporta diferente en las curvas. Por eso, antes de salir, el conductor le explica cómo actuar.</p>
+
+      <div class="ova-callout" style="margin-top:24px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:lightbulb-on-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Ten en cuenta</span><p style="margin:8px 0 0;">El Código Nacional de Tránsito no fija una edad mínima para el acompañante, pero los alcaldes pueden establecer restricciones para proteger a los menores en su municipio (Ministerio de Transporte, concepto 20241340283541 de 2024), así que conviene revisar la norma local antes de llevar a un niño. En la práctica, un niño solo debería viajar como acompañante si alcanza los posapiés con los pies, puede sujetarse por sí mismo durante todo el trayecto y usa un casco certificado de su talla.</p></div>
+      </div>
+
+      <p data-reveal style="margin-top:32px;">El acompañante sube cuando el conductor ya tiene la moto estable y le da la señal, apoya los pies en los posapiés durante todo el recorrido y se sujeta del conductor o de las agarraderas. En las curvas se inclina con el conductor, acompañando el movimiento de la moto, sin contrarrestarlo ni hacer movimientos bruscos.</p>
+
+      <div class="ova-callout ova-callout--success" style="margin-top:24px;" data-reveal>
+        <div class="ova-callout__ico"><iconify-icon icon="mdi:check-circle-outline"></iconify-icon></div>
+        <div><span class="ova-callout__tag">Buena práctica</span><p style="margin:8px 0 0;">Acordar con el acompañante, antes de arrancar, una señal sencilla, como un toque en el hombro, para que avise si necesita que la moto se detenga.</p></div>
+      </div>
